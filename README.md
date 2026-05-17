@@ -26,4 +26,5 @@ React Icons (for action buttons)
 CSS (custom styling)
 
 <h2>📸 UI Screenshot</h2>
-<img width="1564" height="911" alt="To-Do or Not To-Do" src="https://github.com/user-attachments/assets/31416a2b-dfb8-4870-8ea7-ceae14b4b74f" />
+<img width="1920" height="911" alt="To-Do List" src="https://github.com/user-attachments/assets/415028f2-0675-4423-8283-8c13477e36c1" />
+
